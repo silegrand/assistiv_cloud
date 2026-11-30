@@ -1,6 +1,6 @@
 {
-  "week": "2026-W48",
-  "generated": "2026-11-23",
+  "week": "2026-W49",
+  "generated": "2026-11-30",
   "fep": {
     "critical_count": 1,
     "high_count": 1,
@@ -31,7 +31,7 @@
     "fallers": [
       {
         "name": "Swale",
-        "fep": 31,
+        "fep": 30,
         "delta": -23
       },
       {
@@ -46,7 +46,7 @@
       },
       {
         "name": "Maidstone",
-        "fep": 38,
+        "fep": 37,
         "delta": -11
       },
       {
@@ -66,7 +66,7 @@
       },
       {
         "name": "Folkestone & Hythe",
-        "fep": 50,
+        "fep": 49,
         "delta": -6
       }
     ],
@@ -98,7 +98,7 @@
       },
       {
         "name": "Folkestone & Hythe",
-        "fep": 50,
+        "fep": 49,
         "risk": "moderate",
         "delta_week": -6
       },
@@ -128,7 +128,7 @@
       },
       {
         "name": "Maidstone",
-        "fep": 38,
+        "fep": 37,
         "risk": "low",
         "delta_week": -11
       },
@@ -146,7 +146,7 @@
       },
       {
         "name": "Swale",
-        "fep": 31,
+        "fep": 30,
         "risk": "low",
         "delta_week": -23
       }
@@ -263,5 +263,5 @@
       }
     ]
   },
-  "markdown_path": "logs/digest-2026-W48.md"
+  "markdown_path": "logs/digest-2026-W49.md"
 }
