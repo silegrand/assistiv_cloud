@@ -1,156 +1,15 @@
 {
-  "week": "2026-W52",
-  "generated": "2026-12-21",
+  "week": "2026-W53",
+  "generated": "2026-12-28",
   "fep": {
-    "critical_count": 1,
-    "high_count": 2,
-    "top_district": "Thanet",
-    "top_fep": 75,
-    "risers": [
-      {
-        "name": "Thanet",
-        "fep": 75,
-        "delta": 16
-      },
-      {
-        "name": "Tunbridge Wells",
-        "fep": 48,
-        "delta": 14
-      },
-      {
-        "name": "Dartford",
-        "fep": 57,
-        "delta": 8
-      },
-      {
-        "name": "Sevenoaks",
-        "fep": 47,
-        "delta": 7
-      }
-    ],
-    "fallers": [
-      {
-        "name": "Swale",
-        "fep": 33,
-        "delta": -23
-      },
-      {
-        "name": "Ashford",
-        "fep": 38,
-        "delta": -14
-      },
-      {
-        "name": "Gravesham",
-        "fep": 39,
-        "delta": -12
-      },
-      {
-        "name": "Maidstone",
-        "fep": 33,
-        "delta": -11
-      },
-      {
-        "name": "Tonbridge & Malling",
-        "fep": 31,
-        "delta": -11
-      },
-      {
-        "name": "Dover",
-        "fep": 45,
-        "delta": -10
-      },
-      {
-        "name": "Canterbury",
-        "fep": 43,
-        "delta": -9
-      },
-      {
-        "name": "Folkestone & Hythe",
-        "fep": 51,
-        "delta": -6
-      }
-    ],
+    "critical_count": 0,
+    "high_count": 0,
+    "top_district": "\u2014",
+    "top_fep": 0,
+    "risers": [],
+    "fallers": [],
     "crisis_precursors": [],
-    "all_districts": [
-      {
-        "name": "Thanet",
-        "fep": 75,
-        "risk": "critical",
-        "delta_week": 16
-      },
-      {
-        "name": "Dartford",
-        "fep": 57,
-        "risk": "high",
-        "delta_week": 8
-      },
-      {
-        "name": "Medway",
-        "fep": 55,
-        "risk": "high",
-        "delta_week": 1
-      },
-      {
-        "name": "Folkestone & Hythe",
-        "fep": 51,
-        "risk": "moderate",
-        "delta_week": -6
-      },
-      {
-        "name": "Tunbridge Wells",
-        "fep": 48,
-        "risk": "moderate",
-        "delta_week": 14
-      },
-      {
-        "name": "Sevenoaks",
-        "fep": 47,
-        "risk": "moderate",
-        "delta_week": 7
-      },
-      {
-        "name": "Dover",
-        "fep": 45,
-        "risk": "moderate",
-        "delta_week": -10
-      },
-      {
-        "name": "Canterbury",
-        "fep": 43,
-        "risk": "moderate",
-        "delta_week": -9
-      },
-      {
-        "name": "Gravesham",
-        "fep": 39,
-        "risk": "low",
-        "delta_week": -12
-      },
-      {
-        "name": "Ashford",
-        "fep": 38,
-        "risk": "low",
-        "delta_week": -14
-      },
-      {
-        "name": "Swale",
-        "fep": 33,
-        "risk": "low",
-        "delta_week": -23
-      },
-      {
-        "name": "Maidstone",
-        "fep": 33,
-        "risk": "low",
-        "delta_week": -11
-      },
-      {
-        "name": "Tonbridge & Malling",
-        "fep": 31,
-        "risk": "low",
-        "delta_week": -11
-      }
-    ]
+    "all_districts": []
   },
   "agents": {
     "week_total": 0,
@@ -194,48 +53,7 @@
     "upcoming_deployments": []
   },
   "prescribing": {
-    "outliers_150pct_plus": [
-      {
-        "district": "Maidstone",
-        "signal": "Bladder antimusc.",
-        "ratio": 4.34
-      },
-      {
-        "district": "Ashford",
-        "signal": "Bladder antimusc.",
-        "ratio": 4.3
-      },
-      {
-        "district": "Sevenoaks",
-        "signal": "Bladder antimusc.",
-        "ratio": 4.08
-      },
-      {
-        "district": "Canterbury",
-        "signal": "Bladder antimusc.",
-        "ratio": 3.86
-      },
-      {
-        "district": "Sevenoaks",
-        "signal": "Anti-dementia",
-        "ratio": 3.63
-      },
-      {
-        "district": "Gravesham",
-        "signal": "Parkinson's drugs",
-        "ratio": 3.56
-      },
-      {
-        "district": "Medway",
-        "signal": "Bladder antimusc.",
-        "ratio": 3.55
-      },
-      {
-        "district": "Gravesham",
-        "signal": "Anti-dementia",
-        "ratio": 3.54
-      }
-    ]
+    "outliers_150pct_plus": []
   },
-  "markdown_path": "logs/digest-2026-W52.md"
+  "markdown_path": "logs/digest-2026-W53.md"
 }
