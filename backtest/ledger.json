@@ -58,6 +58,14 @@
       "source_sha256": "b4b41803deae2e04",
       "n_districts": 13,
       "scored": false
+    },
+    {
+      "target_month": "2027-01",
+      "frozen_at": "2027-01-01T17:05:14.362794+00:00",
+      "file": "backtest/predictions/fep-2027-01.json",
+      "source_sha256": "7f7bdb07eb78c2b5",
+      "n_districts": 13,
+      "scored": false
     }
   ]
 }
